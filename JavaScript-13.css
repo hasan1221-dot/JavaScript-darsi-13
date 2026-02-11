@@ -1,0 +1,27 @@
+.div{
+    width: 200px;
+    height: 200px;
+    background-color: lightblue;
+    border: 1px solid #000;
+    display: grid;
+    margin: 10px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: aquamarine;
+}
+.natija{
+    display: none;
+    justify-content: center;
+    font-size: 20px;
+}
+.natija.show{
+    display: grid;
+}

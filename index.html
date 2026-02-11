@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hasan.uz — oddiy valyuta konvertori (UZS, USD, EUR, GBP)">
+    <link rel="canonical" href="https://hasan.uz">
+    <link rel="stylesheet" href="JavaScript-13.css">
+    <title>hasan.uz — Valyuta Konvertori</title>
+</head>
+<body>
+    <div class="div">
+        <h3>Valyuta Konvertori</h3>
+        <input type="number" id="amount" placeholder="Miqdorni kiriting" min="0">
+        <select id="fromCurrency">
+            <option value="UZS">UZS (So'm)</option>
+            <option value="USD">USD (Dollar)</option>
+            <option value="EUR">EUR (Evro)</option>
+            <option value="GBP">GBP (Funt)</option>
+        </select>
+        <select id="toCurrency">
+            <option value="USD">USD (Dollar)</option>
+            <option value="EUR">EUR (Evro)</option>
+            <option value="GBP">GBP (Funt)</option>
+        </select>
+        <button id="convertBtn">Konvert qilish</button>
+
+        <div id="result" class="natija">Natija: 0</div>
+    </div>
+
+    <script src="JavaScript-13.js" defer></script>
+</body>
+</html>

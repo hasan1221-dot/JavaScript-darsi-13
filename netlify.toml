@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+  command = ""
+
+[[redirects]]
+  from = "/*"
+  to = "https://hasan.uz/:splat"
+  status = 301
+  force = true
+
+[context.production.environment]
+  NODE_ENV = "production"
